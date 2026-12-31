@@ -1,0 +1,17 @@
+ATLAS DIGITAL DA EUROPA — PROTÓTIPO BERLIM
+
+Conteúdo: história geral, fichas de seis lugares, missões de observação e quiz.
+
+COMO PUBLICAR GRATUITAMENTE
+1. Crie um repositório público no GitHub.
+2. Envie TODOS os arquivos desta pasta para a raiz do repositório.
+3. Em Settings > Pages, escolha Deploy from a branch, branch main e pasta /(root).
+4. Aguarde a publicação HTTPS.
+5. Abra o endereço publicado no Safari do iPhone, com internet.
+6. Aguarde o carregamento completo. Use Compartilhar > Adicionar à Tela de Início.
+7. Abra pelo ícone uma vez online. Depois feche o app, ative modo avião e abra novamente.
+
+IMPORTANTE SOBRE OFFLINE
+O conteúdo textual, CSS, JavaScript, manifest e ícone são armazenados pelo Service Worker. A capa ilustrada é um SVG local e também é armazenada no cache offline. O cache do navegador só é estabelecido depois da primeira visita online ao endereço HTTPS.
+
+Os registros das missões são salvos localmente no navegador por localStorage. Se os dados do site forem apagados, essas marcações podem ser perdidas.
